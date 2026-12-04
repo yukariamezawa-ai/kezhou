@@ -1,91 +1,70 @@
-<div align="right">
-  🌐 <b>English</b> | <a href="README_zh.md">简体中文</a>
-</div>
-
 <div align="center">
 
-<img src="assets/icon.png" width="120" height="120" alt="Lumen KeZhou Logo" />
+<img src="assets/icon.png" width="120" alt="Keelmark Icon" />
 
-# Lumen · KeZhou (刻舟)
+# ⛵ Keelmark (刻舟) v2.0
 
-### Carve fleeting waves into stone. A distraction-free, privacy-hardened media grabber and inspiration vault for AI visionaries and creators.
+**Aesthetic AI Video Inspiration Browser, Smart Prompt Board & Private Sandboxed Vault for Creators**
 
-[![Release](https://img.shields.io/github/v/release/yukariamezawa-ai/kezhou?style=for-the-badge&color=2563eb&logo=github)](https://github.com/yukariamezawa-ai/kezhou/releases/latest)
-[![Core 100% Free](https://img.shields.io/badge/Core-100%25%20Free-10b981?style=for-the-badge&logo=heart)](https://github.com/yukariamezawa-ai/kezhou)
-[![Patreon](https://img.shields.io/badge/Patreon-Sponsor-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/AmezawaYukari/posts/lumen-pro-access-173920520)
-[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/yukariamezawa-ai/kezhou/releases/latest)
-[![Security: SQLCipher](https://img.shields.io/badge/Privacy-SQLCipher%20256-059669?style=for-the-badge&logo=sqlite)](https://github.com/yukariamezawa-ai/kezhou)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-f59e0b?style=for-the-badge&logo=gnu)](LICENSE)
-
-<br/>
-
-**[ 🇬🇧 English ](README.md)** &nbsp;|&nbsp; **[ 🇨🇳 简体中文 ](README_zh.md)**
-
-<br/>
-
-**[ 📥 Download APK ](#download)** &nbsp;•&nbsp; 
-**[ ☕ Sponsor / Pro Pass ](https://www.patreon.com/AmezawaYukari/posts/lumen-pro-access-173920520)** &nbsp;•&nbsp; 
-**[ 📖 Maker's Note ](#makers-note)** &nbsp;•&nbsp; 
-**[ ✨ Highlights ](#highlights)** &nbsp;•&nbsp; 
-**[ 💎 Free vs. Pro ](#free-vs-pro)** &nbsp;•&nbsp; 
-**[ ❓ FAQ ](#faq)**
-
-<br/>
-
-<p align="center">
-  <img src="assets/demo.gif" width="340" alt="Lumen KeZhou Demo - Free AI Video Downloader, Inspo Board and Encrypted Media Vault for Android APK" />
-  <br/>
-  <sub>🎬 <b>Workflow Demo</b>: Stream Sora/Runway &bull; 1-Click Prompt Capture &bull; Storyboard Board &bull; Encrypted Vault</sub>
+<p>
+  <a href="https://github.com/yukariamezawa-ai/kezhou/releases/latest">
+    <img src="https://img.shields.io/github/v/release/yukariamezawa-ai/kezhou?color=0ea5e9&style=for-the-badge&logo=android" alt="Latest Release" />
+  </a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-34d399?style=for-the-badge&logo=android" alt="Android 7.0+" />
+  <img src="https://img.shields.io/badge/Package-com.kezhou.lumen-8b5cf6?style=for-the-badge" alt="Package ID" />
+  <img src="https://img.shields.io/badge/License-GPLv3-f59e0b?style=for-the-badge" alt="GPLv3" />
 </p>
 
+**[ 🇬🇧 English ](README.md)** &nbsp;|&nbsp; **[ 🇨🇳 简体中文 ](README_zh.md)** &nbsp;|&nbsp; **[ 🌐 Landing Page ](https://yukariamezawa-ai.github.io/kezhou/)**
 
----
+<br/>
+
+<img src="assets/demo.gif" width="320" alt="Keelmark 2.0 Interactive Workflow Demo" />
+
+<br/>
+
+[📥 Download APK](#-download--get-started) · [🌟 Highlights](#-what-keelmark-20-does) · [💎 Quota & VIP](#-free-tier-vs-vip) · [❓ FAQ](#-frequently-asked-questions)
 
 </div>
 
-## <a id="makers-note"></a>☕ A Note from the Maker
+---
 
-We’ve all experienced this frustration:
+## ☕ What Changed in Keelmark 2.0 (Formerly Lumen Browser)
 
-- You're exploring Sora, Runway, Kling, or Twitter, and you stumble upon a mind-blowing camera move or a video clip you want to keep for reference;
-- You search for a downloader, only to be ambushed by obnoxious interstitial ads, countdown timers, and an aggressive **"$9.99/month"** paywall after just two downloads;
-- Worse yet, whenever you save personal or sensitive media, it gets dumped right onto the very top of your phone's main camera roll—leaving you in cold sweat whenever you hand your phone to a friend.
+Creators exploring Runway, Kling AI, Sora, Bilibili, or YouTube need one workspace to **browse cleanly, inspect multi-source video streams, curate visual inspiration boards with real cover previews, and isolate offline media inside a private sandbox**.
 
-That is why I created **Lumen (刻舟)**.
+In **v2.0.0**, we evolved *Lumen Browser* into **Keelmark (刻舟 2.0)** with a modular Kotlin + embedded Python 3.13 (`yt-dlp`) engine—preserving the `com.kezhou.lumen` package name for effortless in-place upgrades while shrinking the `arm64-v8a` APK by **65%** (from 67.1 MB down to **23.31 MB**):
 
-I wanted a tool that **just works, with zero corporate trickery, built by a creator for creators**:
-1. **Daily 1080P/720P high-speed saving is 100% free forever** — no "3-trial" traps, no bandwidth throttling;
-2. **Personal media stays in a private bunker** — strictly invisible to Google Photos or gallery scanners, with desensitized notifications;
-3. If you ever need pristine 4K/8K master streams or hardware-grade database encryption, you can **watch a 15-second sponsor video to unlock 24 hours of full Pro access**, or buy me a coffee for a lifetime pass.
-
-Clean, respectful, and built to last.
+1. **Prism Noir 2.0 Experience**: Rebuilt glassmorphism UI with clean single-page portal cards, omnibar navigation, and unified dark BottomSheet dialogs.
+2. **Real-Time Multi-Candidate Extraction**: Embedded Python 3.13 + `yt-dlp` engine supports hotfixable rule packs (`v1/hotfix`) and picks `1080P` / `720P` / audio streams directly inside the browser sheet.
+3. **Inspo Board & Sandboxed Private Vault**: Persistent `16:9` local cover thumbnails (`VaultThumbnailCache`), AI tag generation / structuring, encrypted `.keelmark` backup export with passphrase strength meter, cutout-safe landscape Vault Player, and a 5-tap secret vault entrance with instant shred protection.
 
 ---
 
-## 📱 App Previews
+## 📱 App Previews (v2.0.0)
 
 <div align="center">
   <table>
     <tr>
       <td align="center" width="20%">
-        <b>1. AI Hub & Discovery</b><br/>
-        <img src="assets/screenshots/01_explore_home.png" width="100%" alt="Explore Home" />
+        <b>1. AI Portal & Omnibar</b><br/>
+        <img src="assets/screenshots/01_explore_home.png" width="100%" alt="AI Portal Home" />
       </td>
       <td align="center" width="20%">
-        <b>2. Inspo Board & Shots</b><br/>
+        <b>2. Inspo Board & Covers</b><br/>
         <img src="assets/screenshots/02_inspo_board.png" width="100%" alt="Inspo Board" />
       </td>
       <td align="center" width="20%">
-        <b>3. Detail & Vault Management</b><br/>
-        <img src="assets/screenshots/05_shot_detail.png" width="100%" alt="Shot Details" />
+        <b>3. Smart Media Picker</b><br/>
+        <img src="assets/screenshots/06_ai_candidates.png" width="100%" alt="Smart Candidate Picker" />
       </td>
       <td align="center" width="20%">
-        <b>4. Decoy Calculator Lock</b><br/>
-        <img src="assets/screenshots/04_decoy_disguise.png" width="100%" alt="Decoy Disguise" />
+        <b>4. Cutout-Safe Player</b><br/>
+        <img src="assets/screenshots/05_shot_detail.png" width="100%" alt="Vault Player" />
       </td>
       <td align="center" width="20%">
-        <b>5. Pro Pass & Quota</b><br/>
-        <img src="assets/screenshots/03_quota_license.png" width="100%" alt="Pro License" />
+        <b>5. Private Vault & Shred</b><br/>
+        <img src="assets/screenshots/04_decoy_disguise.png" width="100%" alt="Private Vault" />
       </td>
     </tr>
   </table>
@@ -93,69 +72,54 @@ Clean, respectful, and built to last.
 
 ---
 
-## <a id="highlights"></a>🌟 What Lumen Does for You
+## <a id="highlights"></a>🌟 What Keelmark 2.0 Does
 
-### 🎬 1. Zero-Lag Shot Grabber & Prompt Studio
-* **Native Hub for AI Communities**: One-tap gateways to Sora, Runway Gen-3, Kling AI, Pika, and Civitai with camera movement tags;
-* **Floating Capture Capsule**: While watching any video in the built-in browser, tap the floating capsule to immediately grab high-res posters, authors, and sources without page reloads;
-* **Prompt Studio**: Refine shots on the fly by injecting cinematic tags like `+dolly-in`, `+zoom`, `+tyndall-rays`, and `+cyberpunk`, and export formatted prompts directly into Midjourney or video generation tools.
+### 🎬 1. AI Hub Browser & Floating Capture Capsule
+* **Curated Portal Grid**: Quick launch cards for Kling AI, Dreamina (即梦), Bilibili, YouTube, Xinpianchang (场库), and Runway Watch;
+* **Multi-Source Candidate Sheet**: Inspect extracted qualities, durations, and thumbnails inside a sleek dark modal before queuing;
+* **Inspo Board & AI Tagging**: Organize collected references with local 16:9 cover previews and custom OpenAI-compatible AI structuring.
 
-### ⚡ 2. Generous Offline Saving (1080P / 720P 100% Free)
-* **No Artificial Limits**: 1080P and 720P formats are completely unrestricted and free forever. No sneaky paywalls after a few uses;
-* **Flexible Audio Extraction**: Extract clean background soundtracks directly into MP3, M4A, or lossless FLAC;
-* **High-Speed Multi-Thread Engine**: Powered by industry-standard extraction architecture for smooth, uninterrupted background downloads.
+### ⚡ 2. Embedded Chaquopy Engine + Hotfixable Rules
+* **Ultra-Compact Footprint**: `Keelmark-v2.0.0-arm64-v8a.apk` weighs just **23.31 MB** with bundled Python 3.13 + `yt-dlp`;
+* **Remote Rule Hotfix**: Update extraction rules in-app from the About card without waiting for a full APK release;
+* **Cloud Quota Sync**: Connects to `https://kezhou-quota-worker.yukariamezawa.workers.dev` by default with **10 free offline saves** out of the box and instant `KB-...` VIP activation.
 
-### 🛡️ 3. KuroBox Vault: Never Panic When Lending Your Phone
-* **Invisible to System Gallery**: Downloaded media is stored directly in an app-private sandbox with `.nomedia` guards. **Your system gallery, Google Photos, and messaging pickers will never detect them**;
-* **Desensitized Notifications**: Progress notifications show only clean percentage bars with neutral text—never revealing video titles, sensitive URLs, or thumbnails;
-* **Dual Secret Passcodes**: App icon and launcher mimic a harmless browser. The real vault entrance is concealed behind an address bar trigger (`kezhou://vault`) or tapping the version number 5 times, protected by your custom PIN.
+### 🛡️ 3. Sandboxed Vault & Encrypted Backup
+* **Invisible to System Gallery**: Saved media lives strictly inside app-private storage (never leaked to Photos, WeChat, or gallery scanners unless explicitly exported);
+* **Cutout-Safe Fullscreen Player & Recents Privacy**: Smooth edge-to-edge playback with notch clearance and `FLAG_SECURE` screen-capture protection option;
+* **Encrypted `.keelmark` Archive**: Export and restore your entire collection & metadata with passphrase encryption, plus one-tap red-alert shredding inside the 5-tap Vault.
 
 ---
 
-## <a id="free-vs-pro"></a>💎 Transparency: Free vs. Pro
+## <a id="free-vs-pro"></a>💎 Free Tier vs. VIP
 
-I despise tools that bait users with "free" promises only to turn around and hold their files hostage. Here are the exact ground rules:
-
-| Feature | Base Tier (100% Free Forever) | Pro Pass (Ad Reward or Buy Me a Coffee) |
+| Feature | Free Tier (Default) | VIP License (`KB-...`) |
 | :--- | :---: | :---: |
-| **1080P / 720P High-Speed Saving** | ✅ **Unlimited & Free Forever** | ✅ **Unlimited & Free Forever** |
-| **AI Inspo Grabber & Tagging** | ✅ **Full Access** | ✅ **Full Access** |
-| **Prompt Studio (Kling / MJ / Runway)** | ✅ **Full Access** | ✅ **Full Access** |
-| **Sandbox Isolation & .nomedia Guard** | ✅ **Enabled by Default** | ✅ **Enabled by Default** |
-| **4K / 8K / 60FPS Pristine Streams** | ❌ (Capped at 1080P, great for phones) | 🌟 **Uncompressed Stream Muxing** |
-| **KuroBox SQLCipher 256-bit Database** | Basic Anti-Prying | 🌟 **Full DB Encryption + Decoy Calculator** |
-| **Ad-Free Clean Experience** | Minimal Sponsor Banner | 🌟 **100% Pure Ad-Free** |
-| **How to Unlock** | **Instant, Zero Barriers** | **🎬 Watch 1 Sponsor Video = 24h Full Pro**<br/>*(Or [Buy Me a Coffee](https://www.buymeacoffee.com/yukariamezz) for lifetime pass)* |
-
-> 💡 **Why are 4K and Vault Encryption in Pro?**  
-> High-bitrate 4K stream muxing demands significant on-device compute and bandwidth, and website extraction rules change constantly, requiring weekly maintenance.  
-> Offering a **"Watch an ad for a 24-hour Pro Pass"** model lets non-paying users enjoy everything without spending a cent, while generous supporters help cover server and coffee costs. It is the most honest, sustainable way to keep the project alive.
+| **AI Portal, Omnibar & Board Curation** | ✅ **Included** | ✅ **Included** |
+| **Real 16:9 Cover Thumbnails & Player** | ✅ **Included** | ✅ **Included** |
+| **Encrypted `.keelmark` Vault Backup** | ✅ **Included** | ✅ **Included** |
+| **Offline Media Saves** | **10 Free Saves** (Synced via Quota Worker) | 🌟 **Unlimited Offline Saves** |
+| **4K / High-Bitrate Extraction** | Best Available in Quota | 🌟 **Unrestricted** |
 
 ---
 
 ## <a id="download"></a>📥 Download & Get Started
 
-> 🆕 **v1.9.5** — Enhanced component security & Intent hardening; full WebView crash-guard with onRenderProcessGone; zero Android Lint errors; PIN authenticator dialog improvements & multi-device cloud snapshot conflict merger.
+> 🆕 **v2.0.0** — Brand upgrade to **Keelmark (刻舟)** (`com.kezhou.lumen` compatible upgrade); Chaquopy Python 3.13 engine shrinks `arm64-v8a` APK to **23.31 MB**; persistent HD thumbnails; cutout-safe Vault Player; live quota worker enabled by default.
 
 Choose the APK tailored to your device's CPU architecture:
 
-| Package (APK) | Architecture | Recommended For | File Size | Direct Download |
-| :--- | :--- | :--- | :---: | :--- |
-| **`KeZhou-1.9.5-arm64-v8a-release-github.apk`** | **arm64-v8a** | **Recommended (95%+ Modern Android Phones)** | **~67.1 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v1.9.5/KeZhou-1.9.5-arm64-v8a-release-github.apk) |
-| `KeZhou-1.9.5-universal-release-github.apk` | Universal All-in-One | Older phones or when architecture is unknown | ~207.2 MB | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v1.9.5/KeZhou-1.9.5-universal-release-github.apk) |
-| `KeZhou-1.9.5-armeabi-v7a-release-github.apk` | armeabi-v7a | Legacy 32-bit Android devices | ~56.4 MB | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v1.9.5/KeZhou-1.9.5-armeabi-v7a-release-github.apk) |
-| `KeZhou-1.9.5-x86_64-release-github.apk` | x86_64 | PC Android Emulators / ChromeOS | ~62.2 MB | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v1.9.5/KeZhou-1.9.5-x86_64-release-github.apk) |
-| `KeZhou-1.9.5-x86-release-github.apk` | x86 | Legacy 32-bit PC Emulators | ~61.5 MB | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v1.9.5/KeZhou-1.9.5-x86-release-github.apk) |
+| Package (APK) | Architecture | `versionCode` | File Size | Direct Download |
+| :--- | :--- | :---: | :---: | :--- |
+| **`Keelmark-v2.0.0-arm64-v8a.apk`** | **arm64-v8a** *(Recommended)* | `200000004` | **23.31 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.0/Keelmark-v2.0.0-arm64-v8a.apk) |
+| **`Keelmark-v2.0.0-universal.apk`** | `arm64-v8a` + `x86_64` | `200000000` | **31.70 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.0/Keelmark-v2.0.0-universal.apk) |
 
 <details>
 <summary><b>🔍 View Package SHA-256 Checksums</b></summary>
 
 ```text
-F4C554EBC22F379952E340EE9E5180250A0DEF5E0966EE9581A440FF6A0D0D61  KeZhou-1.9.5-arm64-v8a-release-github.apk
-8740F057D1A05F4C14696ADB5A19AFC4E08F07D982CF7071A6A07D2AF9CAB983  KeZhou-1.9.5-universal-release-github.apk
-735D84A2D61F595E484A363A460CC217AB7F401C93AFF98D37996D4802741610  KeZhou-1.9.5-armeabi-v7a-release-github.apk
-31DB317D079B0574152E4C0A4B6FDB6C65454EBE9BA8156B016142E206DEBDAC  KeZhou-1.9.5-x86_64-release-github.apk
-AFD6631E3C99423DECFAC212F45F217B86442F3F8188DE54DA3D8222D587A21D  KeZhou-1.9.5-x86-release-github.apk
+D5A5A9B35E4B3B428C4B47FB89C34F6FAA5104F35DD09C856F026E9812B7BC92  Keelmark-v2.0.0-arm64-v8a.apk
+48F53F1B935A49B9CDA1AEB1F2A9FBEB230765F24968303A42B9588E34F6DC92  Keelmark-v2.0.0-universal.apk
 ```
 </details>
 
@@ -164,30 +128,30 @@ AFD6631E3C99423DECFAC212F45F217B86442F3F8188DE54DA3D8222D587A21D  KeZhou-1.9.5-x
 ## <a id="faq"></a>❓ Frequently Asked Questions
 
 <details>
-<summary><b>Q1: Why can't I see saved videos in my system photos/gallery app?</b></summary>
+<summary><b>Q1: Can I upgrade directly from Lumen Browser v1.9.5 to Keelmark v2.0.0?</b></summary>
 <br/>
-This is Lumen's primary privacy feature by design! When you save research clips or private inspiration, the last thing you want is for them to show up on your main camera roll when showing photos to colleagues or family. If you ever need to export a video to your public album, simply tap "Export to System Gallery" from the shot details page anytime.
+Yes! Keelmark v2.0.0 retains the <code>com.kezhou.lumen</code> application ID and is signed with the same release certificate on GitHub/Uptodown (higher <code>versionCode</code>: <code>200000004</code> / <code>200000000</code>), so installing it upgrades seamlessly in-place.
 </details>
 
 <details>
-<summary><b>Q2: Will you suddenly put basic features behind a paywall later?</b></summary>
+<summary><b>Q2: Why aren't offline saved clips visible in the system gallery?</b></summary>
 <br/>
-No. This project was born specifically out of frustration with greedy tools that lock up basic features after a few days. 1080P/720P saving, AI shot extraction, and prompt features will remain free forever.
+That is Keelmark's privacy-first design. Offline files live inside an isolated app sandbox so private research clips and references never mix with your camera roll. Use the card menu's Export action whenever you want to publish a clip to the system gallery.
 </details>
 
 <details>
-<summary><b>Q3: Is the Android "Install from Unknown Sources" prompt safe?</b></summary>
+<summary><b>Q3: How do I access the Private Vault?</b></summary>
 <br/>
-100% safe. Because official stores (like Google Play) ban video extraction tools by policy, any standalone APK distribution triggers Android's generic system prompt. All source code is auditable on GitHub, and releases pass strict static analysis checks.
+Tap the version badge in <b>Settings → About</b> 5 times (or type <code>kezhou://vault</code> in the omnibar) to reveal the Private Vault workspace.
 </details>
 
 ---
 
 ## 📜 Acknowledgments & Disclaimer
 
-- Based on and derived from the outstanding open-source project **[YTDLnis](https://github.com/deniscerri/ytdlnis)**, utilizing the battle-tested **yt-dlp** framework. Sincere gratitude to the open-source trailblazers who made this possible.
+- Powered by **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** inside embedded Python 3.13 via Chaquopy.
 - Licensed under the **GNU General Public License v3.0 (GPLv3)**.
-- **Disclaimer**: This software is intended solely for creators conducting local research, study, and legitimate personal media archiving. Please respect copyright laws and the intellectual property rights of original creators. Unauthorized commercial use or infringement is strictly prohibited.
+- **Disclaimer**: Designed strictly for local creator reference archiving, study, and personal media curation. Respect original creators' rights and applicable terms.
 
 ---
 
