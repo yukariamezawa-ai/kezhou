@@ -82,7 +82,7 @@ In **v2.0.0**, we evolved *Lumen Browser* into **Keelmark (刻舟 2.0)** with a 
 ### ⚡ 2. Embedded Chaquopy Engine + Hotfixable Rules
 * **Ultra-Compact Footprint**: `Keelmark-v2.0.0-arm64-v8a.apk` weighs just **23.31 MB** with bundled Python 3.13 + `yt-dlp`;
 * **Remote Rule Hotfix**: Update extraction rules in-app from the About card without waiting for a full APK release;
-* **Cloud Quota Sync**: Connects to `https://kezhou-quota-worker.yukariamezawa.workers.dev` by default with **10 free offline saves** out of the box and instant `KB-...` VIP activation.
+* **Cloud Quota Sync**: Connects to `https://kezhou-quota-worker.yukariamezawa.workers.dev` by default with a **30-day unlimited free trial** out of the box (quiet for the first 23 days, subtle single-line reminder during offline caching in the final 7 days) and instant `KB-...` lifetime activation.
 
 ### 🛡️ 3. Sandboxed Vault & Encrypted Backup
 * **Invisible to System Gallery**: Saved media lives strictly inside app-private storage (never leaked to Photos, WeChat, or gallery scanners unless explicitly exported);
@@ -98,28 +98,28 @@ In **v2.0.0**, we evolved *Lumen Browser* into **Keelmark (刻舟 2.0)** with a 
 | **AI Portal, Omnibar & Board Curation** | ✅ **Included** | ✅ **Included** |
 | **Real 16:9 Cover Thumbnails & Player** | ✅ **Included** | ✅ **Included** |
 | **Encrypted `.keelmark` Vault Backup** | ✅ **Included** | ✅ **Included** |
-| **Offline Media Saves** | **10 Free Saves** (Synced via Quota Worker) | 🌟 **Unlimited Offline Saves** |
+| **Offline Media Saves** | **30-Day Unlimited Free Trial** (Synced via Quota Worker) | 🌟 **Unlimited Forever** |
 | **4K / High-Bitrate Extraction** | Best Available in Quota | 🌟 **Unrestricted** |
 
 ---
 
 ## <a id="download"></a>📥 Download & Get Started
 
-> 🆕 **v2.0.0** — Brand upgrade to **Keelmark (刻舟)** (`com.kezhou.lumen` compatible upgrade); Chaquopy Python 3.13 engine shrinks `arm64-v8a` APK to **23.31 MB**; persistent HD thumbnails; cutout-safe Vault Player; live quota worker enabled by default.
+> 🆕 **v2.0.1** — Upgraded to a **30-day unlimited free trial** synced with the live Cloudflare Quota Worker (quiet during days 30→8, with a single-line reminder during offline caching starting at ≤7 days left); cleaner quiet status display in Settings; keeps `com.kezhou.lumen` seamless upgrade compatibility.
 
 Choose the APK tailored to your device's CPU architecture:
 
 | Package (APK) | Architecture | `versionCode` | File Size | Direct Download |
 | :--- | :--- | :---: | :---: | :--- |
-| **`Keelmark-v2.0.0-arm64-v8a.apk`** | **arm64-v8a** *(Recommended)* | `200000004` | **23.31 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.0/Keelmark-v2.0.0-arm64-v8a.apk) |
-| **`Keelmark-v2.0.0-universal.apk`** | `arm64-v8a` + `x86_64` | `200000000` | **31.70 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.0/Keelmark-v2.0.0-universal.apk) |
+| **`Keelmark-v2.0.1-arm64-v8a.apk`** | **arm64-v8a** *(Recommended)* | `200010004` | **23.31 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-arm64-v8a.apk) |
+| **`Keelmark-v2.0.1-universal.apk`** | `arm64-v8a` + `x86_64` | `200010000` | **31.71 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-universal.apk) |
 
 <details>
 <summary><b>🔍 View Package SHA-256 Checksums</b></summary>
 
 ```text
-D5A5A9B35E4B3B428C4B47FB89C34F6FAA5104F35DD09C856F026E9812B7BC92  Keelmark-v2.0.0-arm64-v8a.apk
-48F53F1B935A49B9CDA1AEB1F2A9FBEB230765F24968303A42B9588E34F6DC92  Keelmark-v2.0.0-universal.apk
+8411A45109556F20A75AE56F5860BE52D0AC2131B0808F13F9AB09DF8714F9D0  Keelmark-v2.0.1-arm64-v8a.apk
+5F0A30ACF2014D2F497DCACE1442C57F6ED143D89CB1CC701C7F5FF42A814D12  Keelmark-v2.0.1-universal.apk
 ```
 </details>
 
@@ -128,9 +128,9 @@ D5A5A9B35E4B3B428C4B47FB89C34F6FAA5104F35DD09C856F026E9812B7BC92  Keelmark-v2.0.
 ## <a id="faq"></a>❓ Frequently Asked Questions
 
 <details>
-<summary><b>Q1: Can I upgrade directly from Lumen Browser v1.9.5 to Keelmark v2.0.0?</b></summary>
+<summary><b>Q1: Can I upgrade directly from Lumen Browser v1.9.5 or Keelmark v2.0.0 to v2.0.1?</b></summary>
 <br/>
-Yes! Keelmark v2.0.0 retains the <code>com.kezhou.lumen</code> application ID and is signed with the same release certificate on GitHub/Uptodown (higher <code>versionCode</code>: <code>200000004</code> / <code>200000000</code>), so installing it upgrades seamlessly in-place.
+Yes! Keelmark v2.0.1 retains the <code>com.kezhou.lumen</code> application ID and is signed with the same release certificate on GitHub (higher <code>versionCode</code>: <code>200010004</code> / <code>200010000</code>), so installing it upgrades seamlessly in-place.
 </details>
 
 <details>

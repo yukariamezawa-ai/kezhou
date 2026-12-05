@@ -82,7 +82,7 @@
 ### ⚡ 2. 轻量高能 Python 解析引擎 + 云端配额同步
 * **极致轻量体积**：`Keelmark-v2.0.0-arm64-v8a.apk` 仅 **23.31 MB**，启动更快、内存占用更低；
 * **免发版规则热更**：在「设置 → 关于」即可检查并应用远端解析规则包；
-* **开箱即用云端授权**：默认接入 `https://kezhou-quota-worker.yukariamezawa.workers.dev`，新设备自带 **10 次免费离线保存配额**，支持兑换 `KB-...` 激活码升级无限次数。
+* **开箱即用云端授权**：默认接入 `https://kezhou-quota-worker.yukariamezawa.workers.dev`，新设备默认享 **30 天无限免费体验**（前 23 天完全静默无打扰，剩余 ≤7 天开始在离线缓存时显示单行提示），支持在设置中兑换 `KB-...` 永久解锁。
 
 ### 🛡️ 3. 沙盒保险箱 + 加密灾备
 * **系统相册不可见**：所有离线素材仅存于应用私有沙盒中，系统相册、社交软件选图均不可见；仅在手动点击「导出至系统相册」时才写入公开目录；
@@ -99,25 +99,25 @@
 | **看板 16:9 封面缓存与全屏播放器** | ✅ **完整开放** | ✅ **完整开放** |
 | **`.keelmark` 口令加密导出/恢复** | ✅ **完整开放** | ✅ **完整开放** |
 | **隐藏保险箱与一键粉碎** | ✅ **完整开放** | ✅ **完整开放** |
-| **云端离线保存配额** | **赠送 10 次免费额度** | 🌟 **无限次离线保存** |
+| **云端离线保存配额** | **30 天无限免费体验**（前 23 天无提示） | 🌟 **永久无限次离线保存** |
 
 ---
 
 ## <a id="download"></a>📥 下载与安装指引
 
-> 🆕 **v2.0.0 重磅发布** — 正式启用新品牌名 **Keelmark（刻舟）**；保留 `com.kezhou.lumen` 支持无缝覆盖升级；Chaquopy Python 3.13 引擎将 `arm64-v8a` 体积压缩至 **23.31 MB**；默认接入 HTTPS 配额服务；全面升级看板缩略图与挖孔安全播放器。
+> 🆕 **v2.0.1 正式发布** — 免费方案升级为 **30 天无限体验**（默认静默不打扰，剩余 ≤7 天开始在离线缓存时显示一行轻量提醒）；设置页体验状态文案同步精简；保留 `com.kezhou.lumen` 支持无缝覆盖升级。
 
 | 安装包文件名 | 适用 CPU 架构 | `versionCode` | 文件大小 | 下载链接 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`Keelmark-v2.0.0-arm64-v8a.apk`** | **arm64-v8a**（主流 64 位安卓手机首选） | `200000004` | **23.31 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.0/Keelmark-v2.0.0-arm64-v8a.apk) |
-| **`Keelmark-v2.0.0-universal.apk`** | `arm64-v8a` + `x86_64`（真机 + 电脑模拟器通用） | `200000000` | **31.70 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.0/Keelmark-v2.0.0-universal.apk) |
+| **`Keelmark-v2.0.1-arm64-v8a.apk`** | **arm64-v8a**（主流 64 位安卓手机首选） | `200010004` | **23.31 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-arm64-v8a.apk) |
+| **`Keelmark-v2.0.1-universal.apk`** | `arm64-v8a` + `x86_64`（真机 + 电脑模拟器通用） | `200010000` | **31.71 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-universal.apk) |
 
 <details>
 <summary><b>🔍 查看安装包 SHA-256 校验值（防篡改核验）</b></summary>
 
 ```text
-D5A5A9B35E4B3B428C4B47FB89C34F6FAA5104F35DD09C856F026E9812B7BC92  Keelmark-v2.0.0-arm64-v8a.apk
-48F53F1B935A49B9CDA1AEB1F2A9FBEB230765F24968303A42B9588E34F6DC92  Keelmark-v2.0.0-universal.apk
+8411A45109556F20A75AE56F5860BE52D0AC2131B0808F13F9AB09DF8714F9D0  Keelmark-v2.0.1-arm64-v8a.apk
+5F0A30ACF2014D2F497DCACE1442C57F6ED143D89CB1CC701C7F5FF42A814D12  Keelmark-v2.0.1-universal.apk
 ```
 </details>
 
@@ -126,9 +126,9 @@ D5A5A9B35E4B3B428C4B47FB89C34F6FAA5104F35DD09C856F026E9812B7BC92  Keelmark-v2.0.
 ## <a id="faq"></a>❓ 常见问题
 
 <details>
-<summary><b>Q1：从之前的 Lumen Browser v1.9.5 升级会丢数据吗？</b></summary>
+<summary><b>Q1：从之前的 Lumen Browser v1.9.5 或 Keelmark v2.0.0 升级会丢数据吗？</b></summary>
 <br/>
-不会。Keelmark 2.0.0 延续使用原包名 <code>com.kezhou.lumen</code> 且签名与版本代号严格递增（GitHub / Uptodown 渠道证书完全一致），安装后即可直接保留原有收藏与设置无缝升级。
+不会。Keelmark 2.0.1 延续使用原包名 <code>com.kezhou.lumen</code> 且签名与版本代号严格递增（<code>200010004</code> / <code>200010000</code>），安装后即可直接保留原有收藏与设置无缝升级。
 </details>
 
 <details>
