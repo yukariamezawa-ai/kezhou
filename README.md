@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/github/v/release/yukariamezawa-ai/kezhou?color=0ea5e9&style=for-the-badge&logo=android" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-34d399?style=for-the-badge&logo=android" alt="Android 7.0+" />
-  <img src="https://img.shields.io/badge/Package-com.kezhou.lumen-8b5cf6?style=for-the-badge" alt="Package ID" />
+  <img src="https://img.shields.io/badge/Package-com.keelmark.app-8b5cf6?style=for-the-badge" alt="Package ID" />
   <img src="https://img.shields.io/badge/License-GPLv3-f59e0b?style=for-the-badge" alt="GPLv3" />
 </p>
 
@@ -105,21 +105,21 @@ In **v2.0.0**, we evolved *Lumen Browser* into **Keelmark (刻舟 2.0)** with a 
 
 ## <a id="download"></a>📥 Download & Get Started
 
-> 🆕 **v2.0.1** — Upgraded to a **30-day unlimited free trial** synced with the live Cloudflare Quota Worker (quiet during days 30→8, with a single-line reminder during offline caching starting at ≤7 days left); cleaner quiet status display in Settings; keeps `com.kezhou.lumen` seamless upgrade compatibility.
+> 🆕 **v2.1.0** — Unified clean package ID **`com.keelmark.app`** with one official release signature across all stores; foldable/Z Fold screen continuity fix (no browser reload on fold/unfold); updated embedded `yt-dlp 2026.12.6`; **30-day unlimited free trial** (quiet for 23 days, subtle single-line reminder during offline caching at ≤7 days left).
 
 Choose the APK tailored to your device's CPU architecture:
 
 | Package (APK) | Architecture | `versionCode` | File Size | Direct Download |
 | :--- | :--- | :---: | :---: | :--- |
-| **`Keelmark-v2.0.1-arm64-v8a.apk`** | **arm64-v8a** *(Recommended)* | `200010004` | **23.31 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-arm64-v8a.apk) |
-| **`Keelmark-v2.0.1-universal.apk`** | `arm64-v8a` + `x86_64` | `200010000` | **31.71 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-universal.apk) |
+| **`Keelmark-v2.1.0-arm64-v8a.apk`** | **arm64-v8a** *(Recommended)* | `201000004` | **23.32 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.1.0/Keelmark-v2.1.0-arm64-v8a.apk) |
+| **`Keelmark-v2.1.0-universal.apk`** | `arm64-v8a` + `x86_64` | `201000000` | **31.72 MB** | [👉 Download](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.1.0/Keelmark-v2.1.0-universal.apk) |
 
 <details>
 <summary><b>🔍 View Package SHA-256 Checksums</b></summary>
 
 ```text
-8411A45109556F20A75AE56F5860BE52D0AC2131B0808F13F9AB09DF8714F9D0  Keelmark-v2.0.1-arm64-v8a.apk
-5F0A30ACF2014D2F497DCACE1442C57F6ED143D89CB1CC701C7F5FF42A814D12  Keelmark-v2.0.1-universal.apk
+FFCA8F8822E3EDD5DE9D3F5F6680CEECC38E812193770C3F493ED3B61AC62695  Keelmark-v2.1.0-arm64-v8a.apk
+D8A2AA5FF1A0526D52FF58EFB24C7064D0402E5237E1E307927492D82C811BA3  Keelmark-v2.1.0-universal.apk
 ```
 </details>
 
@@ -128,9 +128,9 @@ Choose the APK tailored to your device's CPU architecture:
 ## <a id="faq"></a>❓ Frequently Asked Questions
 
 <details>
-<summary><b>Q1: Can I upgrade directly from Lumen Browser v1.9.5 or Keelmark v2.0.0 to v2.0.1?</b></summary>
+<summary><b>Q1: How do I migrate from legacy <code>com.kezhou.lumen</code> (v1.9.x / v2.0.x) to v2.1.0?</b></summary>
 <br/>
-Yes! Keelmark v2.0.1 retains the <code>com.kezhou.lumen</code> application ID and is signed with the same release certificate on GitHub (higher <code>versionCode</code>: <code>200010004</code> / <code>200010000</code>), so installing it upgrades seamlessly in-place.
+Starting with <b>v2.1.0</b>, Keelmark uses the unified package ID <code>com.keelmark.app</code> and a single official release signature across every store. Simply export a <code>.keelmark</code> encrypted backup in the old app's Settings, install <code>v2.1.0</code> alongside it, import your backup, and uninstall the legacy app.
 </details>
 
 <details>

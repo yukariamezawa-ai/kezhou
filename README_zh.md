@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/github/v/release/yukariamezawa-ai/kezhou?color=0ea5e9&style=for-the-badge&logo=android" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-34d399?style=for-the-badge&logo=android" alt="Android 7.0+" />
-  <img src="https://img.shields.io/badge/Package-com.kezhou.lumen-8b5cf6?style=for-the-badge" alt="Package ID" />
+  <img src="https://img.shields.io/badge/Package-com.keelmark.app-8b5cf6?style=for-the-badge" alt="Package ID" />
   <img src="https://img.shields.io/badge/License-GPLv3-f59e0b?style=for-the-badge" alt="GPLv3" />
 </p>
 
@@ -105,19 +105,19 @@
 
 ## <a id="download"></a>📥 下载与安装指引
 
-> 🆕 **v2.0.1 正式发布** — 免费方案升级为 **30 天无限体验**（默认静默不打扰，剩余 ≤7 天开始在离线缓存时显示一行轻量提醒）；设置页体验状态文案同步精简；保留 `com.kezhou.lumen` 支持无缝覆盖升级。
+> 🆕 **v2.1.0 正式发布** — 启用全新统一包名 **`com.keelmark.app`**，全渠道统一采用正式签名证书（彻底告别跨渠道签名冲突）；修复折叠屏开合导致浏览器重载的问题；更新内置 `yt-dlp 2026.12.6` 引擎；新设备默认享 **30 天无限免费体验**（前 23 天静默，剩余 ≤7 天离线缓存单行提醒）。
 
 | 安装包文件名 | 适用 CPU 架构 | `versionCode` | 文件大小 | 下载链接 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`Keelmark-v2.0.1-arm64-v8a.apk`** | **arm64-v8a**（主流 64 位安卓手机首选） | `200010004` | **23.31 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-arm64-v8a.apk) |
-| **`Keelmark-v2.0.1-universal.apk`** | `arm64-v8a` + `x86_64`（真机 + 电脑模拟器通用） | `200010000` | **31.71 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.0.1/Keelmark-v2.0.1-universal.apk) |
+| **`Keelmark-v2.1.0-arm64-v8a.apk`** | **arm64-v8a**（主流 64 位安卓手机首选） | `201000004` | **23.32 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.1.0/Keelmark-v2.1.0-arm64-v8a.apk) |
+| **`Keelmark-v2.1.0-universal.apk`** | `arm64-v8a` + `x86_64`（真机 + 电脑模拟器通用） | `201000000` | **31.72 MB** | [👉 直接下载](https://github.com/yukariamezawa-ai/kezhou/releases/download/v2.1.0/Keelmark-v2.1.0-universal.apk) |
 
 <details>
 <summary><b>🔍 查看安装包 SHA-256 校验值（防篡改核验）</b></summary>
 
 ```text
-8411A45109556F20A75AE56F5860BE52D0AC2131B0808F13F9AB09DF8714F9D0  Keelmark-v2.0.1-arm64-v8a.apk
-5F0A30ACF2014D2F497DCACE1442C57F6ED143D89CB1CC701C7F5FF42A814D12  Keelmark-v2.0.1-universal.apk
+FFCA8F8822E3EDD5DE9D3F5F6680CEECC38E812193770C3F493ED3B61AC62695  Keelmark-v2.1.0-arm64-v8a.apk
+D8A2AA5FF1A0526D52FF58EFB24C7064D0402E5237E1E307927492D82C811BA3  Keelmark-v2.1.0-universal.apk
 ```
 </details>
 
@@ -126,9 +126,9 @@
 ## <a id="faq"></a>❓ 常见问题
 
 <details>
-<summary><b>Q1：从之前的 Lumen Browser v1.9.5 或 Keelmark v2.0.0 升级会丢数据吗？</b></summary>
+<summary><b>Q1：从旧包名 <code>com.kezhou.lumen</code>（v1.9.x / v2.0.x）如何迁移到 v2.1.0？</b></summary>
 <br/>
-不会。Keelmark 2.0.1 延续使用原包名 <code>com.kezhou.lumen</code> 且签名与版本代号严格递增（<code>200010004</code> / <code>200010000</code>），安装后即可直接保留原有收藏与设置无缝升级。
+自 <b>v2.1.0</b> 起统一启用新包名 <code>com.keelmark.app</code> 与全渠道统一正式签名，可与旧版并存安装：在旧版「设置」导出 <code>.keelmark</code> 加密备份 → 安装 <code>v2.1.0</code> 导入恢复 → 卸载旧版即可。
 </details>
 
 <details>
