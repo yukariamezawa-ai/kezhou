@@ -2,9 +2,9 @@
 
 <img src="assets/icon.png" width="120" alt="Keelmark 刻舟图标" />
 
-# ⛵ Keelmark 刻舟 2.0
+# ⛵ Keelmark 刻舟 v2.1
 
-**专为视频创作者与视觉灵感收集者打造的美学浏览器、智能看板与隐私保险箱**
+**Android 私密视频浏览器、全站嗅探下载器（`yt-dlp`）与隐藏加密保险箱**
 
 <p>
   <a href="https://github.com/yukariamezawa-ai/kezhou/releases/latest">
@@ -15,56 +15,56 @@
   <img src="https://img.shields.io/badge/License-GPLv3-f59e0b?style=for-the-badge" alt="GPLv3" />
 </p>
 
-**[ 🇬🇧 English ](README.md)** &nbsp;|&nbsp; **[ 🇨🇳 简体中文 ](README_zh.md)** &nbsp;|&nbsp; **[ 🌐 官网着陆页 ](https://yukariamezawa-ai.github.io/kezhou/)**
+**[ 🇬🇧 English ](README.md)** &nbsp;|&nbsp; **[ 🇨🇳 简体中文 ](README_zh.md)** &nbsp;|&nbsp; **[ 🌐 官网着陆页 ](https://yukariamezawa-ai.github.io/kezhou/)** &nbsp;|&nbsp; **[ 💎 终身 VIP ](https://www.patreon.com/AmezawaYukari/posts/lumen-pro-access-173920520)**
 
 <br/>
 
-<img src="assets/demo.gif" width="320" alt="Keelmark 2.0 实机功能演示" />
+<img src="assets/demo.gif" width="320" alt="Keelmark 实机功能演示" />
 
 <br/>
 
-[📥 下载新版 APK](#-download) · [🌟 核心功能](#-highlights) · [💎 配额与授权](#-free-vs-pro) · [❓ 常见问题](#-faq)
+[📥 下载新版 APK](#-download) · [🌟 核心功能](#-highlights) · [💎 试用与 VIP](#-free-vs-pro) · [❓ 常见问题](#-faq)
 
 </div>
 
 ---
 
-## ☕ 从 Lumen Browser 到 Keelmark 刻舟 2.0
+## ☕ 真实定位：把私密浏览、全站抓包下载与本地隐藏保险箱合二为一
 
-日常在即梦、可灵、B站、YouTube、Runway、场库浏览运镜与参考短片时，你真正需要的不是充斥广告的下载器，而是一个**浏览无干扰、一键识别高画质音视频流、自动保留封面预览、且所有离线素材严格隔离在私密沙盒中**的创作灵感工作台。
+如果你平时需要在手机上**无痕看片、一键嗅探下载 1000+ 网站的视频（含社交平台、海外视频站与私密站点），并且绝对不想让下载内容出现在系统相册和微信选图里**，Keelmark 刻舟把整套链路打包进了一个仅 **23.32 MB** 的轻量安卓客户端。
 
-在 **v2.0.0** 中，原 **Lumen Browser** 正式品牌升级为 **Keelmark 刻舟 2.0**（继续保留原包名 `com.kezhou.lumen`，老版本可无缝覆盖升级，数据不丢失）。底层采用模块化 Kotlin + 内嵌 Python 3.13 (`yt-dlp`) 引擎重构，`arm64-v8a` 安装包体积从 67.1 MB 压缩至 **23.31 MB**（瘦身 **65%**）：
+在 **v2.0 / v2.1** 中，底层采用模块化 Kotlin + 内嵌 **Python 3.13 (`yt-dlp 2026.12.6`)** 重构，前台保留**低调的暗黑浏览器外壳（日常别人借手机或瞄一眼完全不露馅）**，真实离线媒体库则藏在系统相册不可见的 `.nomedia` 私有沙盒中：
 
-1. **Prism Noir 2.0 全新暗夜磨砂视觉**：统一深色 BottomSheet 弹窗、极简地址栏、主页灵感门户直达卡与流畅动效。
-2. **多候选清晰度直采引擎**：内置 Python 3.13 + `yt-dlp` 解析引擎并支持热更新规则包，自动提取多分辨率画面与音频轨，真实进度实时反馈。
-3. **16:9 实体封面看板 & 隐私保险箱**：全新 `VaultThumbnailCache` 自动落盘视频封面；支持 `.keelmark` 加密导出导入（含密码强度提示）、全面屏挖孔安全区播放器、连续点击版本号 5 次开启私密保险箱与一键粉碎防护。
+1. **默认无痕浏览器 + 全站视频嗅探下载**：默认不留 Cookie 与浏览痕迹，支持移动/桌面 UA 切换与一键清痕；浏览任意视频页自动嗅探流媒体，内置 `yt-dlp` 支持 `4K` / `1080p` / `720p` / 纯音频下载，并支持规则热更新。
+2. **系统相册彻底不可见的 `.nomedia` 隐私沙盒**：所有离线视频与 `16:9` 封面仅存放在应用私有隔离目录，系统图库、Google 相册、微信/QQ 选图完全扫不到；也支持将手机里的私密视频导入保险箱隐藏。
+3. **前台低调外壳防社死 + 隐藏暗号 + 一键粉碎**：**设置 → 关于 → 版本号连点 5 次**，或地址栏输入 `keelmark://vault`（旧暗号 `kezhou://vault` 同样可用）进入隐藏保险箱；支持 `FLAG_SECURE` 最近任务防窥与防截屏、文件头覆写一键粉碎，以及口令加密的 `.keelmark` 备份迁移。
 
 ---
 
-## 📱 v2.0.0 实机界面预览
+## 📱 实机界面预览
 
 <div align="center">
   <table>
     <tr>
       <td align="center" width="20%">
-        <b>1. AI 创作门户</b><br/>
-        <img src="assets/screenshots/01_explore_home.png" width="100%" alt="AI 创作门户" />
+        <b>1. 低调无痕浏览器</b><br/>
+        <img src="assets/screenshots/01_explore_home.png" width="100%" alt="低调无痕浏览器" />
       </td>
       <td align="center" width="20%">
-        <b>2. 灵感看板与封面</b><br/>
-        <img src="assets/screenshots/02_inspo_board.png" width="100%" alt="灵感看板" />
+        <b>2. 离线片库与封面</b><br/>
+        <img src="assets/screenshots/02_inspo_board.png" width="100%" alt="离线片库与封面" />
       </td>
       <td align="center" width="20%">
-        <b>3. 智能候选采摘窗</b><br/>
-        <img src="assets/screenshots/06_ai_candidates.png" width="100%" alt="智能候选采摘" />
+        <b>3. 清晰度嗅探下载</b><br/>
+        <img src="assets/screenshots/06_ai_candidates.png" width="100%" alt="清晰度嗅探下载" />
       </td>
       <td align="center" width="20%">
         <b>4. 挖孔安全播放器</b><br/>
-        <img src="assets/screenshots/05_shot_detail.png" width="100%" alt="安全播放器" />
+        <img src="assets/screenshots/05_shot_detail.png" width="100%" alt="挖孔安全播放器" />
       </td>
       <td align="center" width="20%">
-        <b>5. 私密保险箱</b><br/>
-        <img src="assets/screenshots/04_decoy_disguise.png" width="100%" alt="私密保险箱" />
+        <b>5. 隐藏保险箱与粉碎</b><br/>
+        <img src="assets/screenshots/04_decoy_disguise.png" width="100%" alt="隐藏保险箱与粉碎" />
       </td>
     </tr>
   </table>
@@ -74,38 +74,40 @@
 
 ## <a id="highlights"></a>🌟 核心功能亮点
 
-### 🎬 1. 沉浸式 AI 视觉浏览器 + 灵感看板
-* **精选门户网格**：首页直达 **可灵 AI · Kling**、**即梦 · Dreamina**、**Bilibili · 拉片**、**YouTube · 4K**、**场库 · 新片场**、**Runway Watch**；
-* **智能采摘胶囊**：浏览视频页自动触发多候选媒体流列表，清晰展示分辨率、音轨与缩略图；
-* **AI 自动归类整理**：可配置自定义 OpenAI 兼容接口（密钥通过 Android Keystore AES-GCM 加密存储），一键结构化标签并筛选看板内容。
+### 🌐 1. 无痕浏览器 + 全站视频流嗅探（yt-dlp）
+* **默认无痕不留痕**：默认开启无痕策略，尽量不留本地 Cookie 与缓存；支持随时切换桌面版网页、折叠屏无缝不重载，以及一键彻底清除浏览数据。
+* **1000+ 站点高清提取**：内置 Python 3.13 + `yt-dlp 2026.12.6` 引擎，适配主流视频站、社交媒体及各类海外视频网页，自动弹出 `4K` / `1080p` / `720p` / 音频候选流。
+* **免发版规则热更新**：站点解析策略变化时，直接在「设置 → 关于」即可检查并热更新规则包，无需苦等新版 APK。
 
-### ⚡ 2. 轻量高能 Python 解析引擎 + 云端配额同步
-* **极致轻量体积**：`Keelmark-v2.0.0-arm64-v8a.apk` 仅 **23.31 MB**，启动更快、内存占用更低；
-* **免发版规则热更**：在「设置 → 关于」即可检查并应用远端解析规则包；
-* **开箱即用云端授权**：默认接入 `https://kezhou-quota-worker.yukariamezawa.workers.dev`，新设备默认享 **30 天无限免费体验**（前 23 天完全静默无打扰，剩余 ≤7 天开始在离线缓存时显示单行提示），支持在设置中兑换 `KB-...` 永久解锁。
+### 🛡️ 2. 系统相册不可见的 `.nomedia` 隐私沙盒
+* **与系统图库物理隔离**：离线视频及封面缓存均写入带 `.nomedia` 隔离的私有沙盒，系统相册、文件管理默认分类和聊天软件选图完全看不见。
+* **本地视频导入与按需导出**：支持把手机相册里不想暴露的本地视频直接导入保险箱；需要时也可单条或批量导出到 `Movies/Keelmark` 或指定目录。
+* **本地 ExoPlayer 离线播控**：支持倍速播放、横竖屏旋转与全面屏挖孔安全区适配，离线流畅播放不卡顿。
 
-### 🛡️ 3. 沙盒保险箱 + 加密灾备
-* **系统相册不可见**：所有离线素材仅存于应用私有沙盒中，系统相册、社交软件选图均不可见；仅在手动点击「导出至系统相册」时才写入公开目录；
-* **最近任务防窥 & 全屏安全播放**：默认启用安全窗口保护（可开关），横屏播放器避让刘海与挖孔；
-* **`.keelmark` 加密备份**：支持设置口令导出加密归档并跨设备恢复；隐藏保险箱（关于页连点 5 次或地址栏输入 `kezhou://vault`）支持一键红色警报彻底粉碎。
+### 🔐 3. 前台防社死外壳 + 暗号门禁 + 彻底粉碎
+* **前台低调不露馅**：日常打开呈现为极简暗黑浏览器界面，外人借用手机或瞥见屏幕不易尴尬。
+* **双暗号呼出隐藏空间**：前往 **设置 → 关于** 连续点击版本号 5 次，或在地址栏直接输入 `keelmark://vault`（兼容旧版 `kezhou://vault`）进入隐私媒体库。
+* **防窥截屏 & 文件头覆写粉碎**：开启「隐藏最近任务预览（`FLAG_SECURE`）」后，多任务后台自动遮挡画面并禁止截屏；「粉碎」会先对文件头覆写归零再删除，防止恢复；支持 `.keelmark` 加密导出换机迁移。
 
 ---
 
-## <a id="free-vs-pro"></a>💎 免费配额与 VIP 权益
+## <a id="free-vs-pro"></a>💎 免费体验与 VIP 权益
 
-| 功能特性 | 免费版（开箱默认） | VIP 激活（`KB-...` 兑换码） |
+> 新设备开箱默认接入 `https://kezhou-quota-worker.yukariamezawa.workers.dev`，享有 **30 天无限次免费离线下载体验**（前 23 天完全静默无打扰，最后 7 天仅在离线保存时显示单行提示）。
+
+| 功能特性 | 免费版（30 天无限体验） | 终身 VIP（`KB-...` · [Patreon 获取](https://www.patreon.com/AmezawaYukari/posts/lumen-pro-access-173920520)） |
 | :--- | :---: | :---: |
-| **浏览器门户与多站灵感采摘** | ✅ **完整开放** | ✅ **完整开放** |
-| **看板 16:9 封面缓存与全屏播放器** | ✅ **完整开放** | ✅ **完整开放** |
-| **`.keelmark` 口令加密导出/恢复** | ✅ **完整开放** | ✅ **完整开放** |
-| **隐藏保险箱与一键粉碎** | ✅ **完整开放** | ✅ **完整开放** |
-| **云端离线保存配额** | **30 天无限免费体验**（前 23 天无提示） | 🌟 **永久无限次离线保存** |
+| **默认无痕浏览器、UA 切换与一键清痕** | ✅ **完整开放** | ✅ **完整开放** |
+| **`.nomedia` 隐藏保险箱与本地安全播放器** | ✅ **完整开放** | ✅ **完整开放** |
+| **本地视频导入、文件头覆写粉碎与 `.keelmark` 加密备份** | ✅ **完整开放** | ✅ **完整开放** |
+| **全站嗅探离线下载（`yt-dlp`）** | **30 天无限次免费体验** | 🌟 **永久无限次下载（$9.99 买断）** |
+| **4K / 高码率清晰度提取** | 体验期内可用 | 🌟 **永久无限制** |
 
 ---
 
 ## <a id="download"></a>📥 下载与安装指引
 
-> 🆕 **v2.1.0 正式发布** — 启用全新统一包名 **`com.keelmark.app`**，全渠道统一采用正式签名证书（彻底告别跨渠道签名冲突）；修复折叠屏开合导致浏览器重载的问题；更新内置 `yt-dlp 2026.12.6` 引擎；新设备默认享 **30 天无限免费体验**（前 23 天静默，剩余 ≤7 天离线缓存单行提醒）。
+> 🆕 **v2.1.0 正式发布** — 启用全新统一包名 **`com.keelmark.app`**，全渠道统一正式签名；修复折叠屏开合导致浏览器重载的问题；更新内置 `yt-dlp 2026.12.6` 引擎；新设备默认享 **30 天无限免费体验**（前 23 天静默，剩余 ≤7 天离线缓存单行提醒）。
 
 | 安装包文件名 | 适用 CPU 架构 | `versionCode` | 文件大小 | 下载链接 |
 | :--- | :--- | :---: | :---: | :--- |
@@ -132,24 +134,24 @@ D8A2AA5FF1A0526D52FF58EFB24C7064D0402E5237E1E307927492D82C811BA3  Keelmark-v2.1.
 </details>
 
 <details>
-<summary><b>Q2：为什么离线保存后在系统相册里看不到视频？</b></summary>
+<summary><b>Q2：为什么离线下载后在系统相册里看不到视频？</b></summary>
 <br/>
-这是刻舟的核心隐私保护机制。离线素材隔离保存在应用私密沙盒内，防止工作参考素材混入日常相册。如需分享，可在素材卡片菜单中随时点击「导出到系统相册」。
+这是刻舟的核心隐私保护设计。所有离线视频和封面均隔离保存在带 <code>.nomedia</code> 的应用私有沙盒中，彻底防止混入系统相册、云相册或微信发图列表。如需导出，可在条目菜单中随时手动导出到系统相册或指定文件夹。
 </details>
 
 <details>
-<summary><b>Q3：如何进入隐藏的私密保险箱？</b></summary>
+<summary><b>Q3：如何打开隐藏的私密保险箱？</b></summary>
 <br/>
-前往 <b>设置 → 关于</b>，连续点击版本号区域 5 次，或在浏览地址栏输入 <code>kezhou://vault</code> 即可呼出隐藏保险箱入口。
+前往 <b>设置 → 关于</b>，连续点击版本号区域 5 次，或在浏览器地址栏输入 <code>keelmark://vault</code>（兼容旧版 <code>kezhou://vault</code>）即可直接进入隐藏保险箱。
 </details>
 
 ---
 
 ## 📜 致谢与免责声明
 
-- 解析引擎底层基于开源项目 **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** 与 Chaquopy Python 3.13 运行时构建。
+- 解析引擎底层基于开源项目 **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**（`2026.12.6`）与 Chaquopy Python 3.13 运行时构建。
 - 本项目遵循 **GNU General Public License v3.0 (GPLv3)** 协议开源分发。
-- **免责声明**：本软件仅供创作者用于视觉灵感学习研究、分镜拉片分析与个人合法备份，严禁用于侵犯原作者版权或未经授权的商业分发。
+- **免责声明**：本软件为个人隐私浏览器、离线媒体保存与本地加密保险箱工具，仅供合法个人备份与离线观看使用；请遵守当地法律法规、版权规定及目标网站服务条款。
 
 ---
 
